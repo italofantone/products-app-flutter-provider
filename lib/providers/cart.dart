@@ -35,5 +35,31 @@ class Cart extends ChangeNotifier {
     ),
   ];
 
+  final List<Product> _cart = [];
+
   List<Product> get items => _items;
+
+  List<Product> get cart => _cart;
+
+  void addToCart(Product product) {
+    _cart.add(product);
+
+    notifyListeners();
+  }
+
+  void removeFromCart(Product product) {
+    _cart.remove(product);
+
+    notifyListeners();
+  }
+
+  double get total {
+    double total = 0.0;
+
+    for (var item in _cart) {
+      total += item.price;
+    }
+
+    return total;
+  }
 }

@@ -17,14 +17,14 @@ class HomeScreen extends StatelessWidget {
         padding: EdgeInsets.all(24.0),
         child: Column(
           children: [
-            const SizedBox(height: 20),
+            const Spacer(),
             Image.asset('assets/images/kindle_$imageNumber.jpg'),
             const SizedBox(height: 20),
 
             Text(
               'My Store is the best place to discover and buy new Kindle devices',
               style: TextStyle(
-                fontSize: 20,
+                fontSize: 28,
                 fontWeight: FontWeight.bold,
               ),
               textAlign: TextAlign.center,
@@ -35,9 +35,8 @@ class HomeScreen extends StatelessWidget {
             Text(
               'Find the perfect Kindle for you',
               style: TextStyle(
-                fontSize: 12,
+                fontSize: 16,
               ),
-              textAlign: TextAlign.center,
             ),
 
             const Spacer(),
@@ -57,7 +56,7 @@ class HomeScreen extends StatelessWidget {
                   'Shop Now',
                   style: TextStyle(
                     color: Colors.white,
-                    fontSize: 14,
+                    fontSize: 18,
                     fontWeight: FontWeight.bold,
                   ),
                 ),

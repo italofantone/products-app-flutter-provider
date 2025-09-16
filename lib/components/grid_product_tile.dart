@@ -1,15 +1,17 @@
 import 'package:flutter/material.dart';
 
-class ProductTile extends StatelessWidget {
+class GridProductTile extends StatelessWidget {
   final String name;
   final double price;
   final String image;
+  final void Function() onPressed;
 
-  const ProductTile({
+  const GridProductTile({
     super.key,
     required this.name,
     required this.price,
     required this.image,
+    required this.onPressed,
   });
 
   @override
@@ -28,20 +30,20 @@ class ProductTile extends StatelessWidget {
 
         Text(
           name,
-          style: TextStyle(fontSize: 12),
+          style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
           overflow: TextOverflow.ellipsis,
         ),
         
         const SizedBox(height: 4),
 
         MaterialButton(
-          onPressed: () => {},
+          onPressed: onPressed,
           color: Colors.black,
           child: Text(
             '\$ ${price.toString()}', 
             style: TextStyle(
               color: Colors.white,
-              fontSize: 12,
+              fontSize: 14,
               fontWeight: FontWeight.bold,
             ),
           ),
