@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:products/screens/list_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   HomeScreen({super.key});
@@ -42,9 +43,10 @@ class HomeScreen extends StatelessWidget {
             const Spacer(),
 
             GestureDetector(
-              onTap: () {
-                // Handle tap event
-              },
+              onTap: () => Navigator.pushReplacement(
+                context,
+                MaterialPageRoute(builder: (context) => const ListScreen()),
+              ),
               child: Container(
                 padding: EdgeInsets.symmetric(vertical: 12, horizontal: 24),
                 decoration: BoxDecoration(
