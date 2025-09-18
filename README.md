@@ -1,12 +1,14 @@
 # Products App (Flutter + Provider)
 
+This project has an educational purpose, focused on practicing state management with Provider in Flutter. The application is structured following the principle of separation of concerns:
+
+If you like this project, give it a ⭐ on GitHub!
+
 ## 📸 Screenshots
 
 | Home Screen | Product List | Cart Screen |
 |-------------|--------------|-------------|
 | ![Home](art/screenshot_1.png) | ![List](art/screenshot_2.png) | ![Cart](art/screenshot_3.png) |
-
-This project has an educational purpose, focused on practicing state management with Provider in Flutter. The application is structured following the principle of separation of concerns:
 
 - **models** for data structures,
 - **providers** for business logic and state management,
@@ -18,6 +20,7 @@ This organization aims to promote good architectural practices, keeping the code
 ## Contact
 
 - **Email**: [hola@italofantone.com](mailto:hola@italofantone.com)
+- **Web**: [italofantone.com](https://italofantone.com)
 - **LinkedIn**: [italofantone](https://linkedin.com/in/italofantone)
 
 ## Donations
